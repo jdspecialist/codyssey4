@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>누군가의 귀인 | 포트폴리오</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <nav class="navbar" aria-label="메인 네비게이션">
+      <a href="#hero" class="logo">MyPortfolio</a>
+
+      <button
+        type="button"
+        class="hamburger"
+        id="hamburger-btn"
+        aria-label="메뉴 열기"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#hero" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="다크 모드 전환">
+        다크 모드
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Hero -->
+    <section id="hero" class="section hero reveal" aria-labelledby="hero-heading">
+      <div class="container">
+        <p class="hero-greeting">안녕하세요, 반갑습니다!</p>
+        <h1 id="hero-heading" class="hero-title">
+          저는 <span id="hero-name">누군가의 귀인</span>입니다.
+        </h1>
+        <p class="hero-desc">
+          사용자 경험과 웹의 동작 원리를 고민하며 프론트엔드 개발을 공부하고 있습니다.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">프로젝트 보기</a>
+          <a href="#contact" class="btn btn-secondary">연락하기</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About -->
+    <section id="about" class="section about reveal" aria-labelledby="about-heading">
+      <div class="container">
+        <h2 id="about-heading" class="section-title">About Me</h2>
+        <div class="about-content">
+          <figure class="profile-figure">
+            <img
+              src="images/profile.jpg"
+              alt="노트북 앞에서 작업 중인 포트폴리오 작성자 프로필 사진"
+              class="profile-img"
+            />
+          </figure>
+          <article class="about-text">
+            <h3>기초부터 탄탄하게 쌓는 웹 개발자</h3>
+            <p>
+              순수 HTML, CSS, JavaScript의 기본기부터 차근차근 다지며, 상태 변화가 화면에
+              반영되는 흐름을 이해하고 구현하는 데 집중하고 있습니다.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Skills -->
+    <section id="skills" class="section skills reveal" aria-labelledby="skills-heading">
+      <div class="container">
+        <h2 id="skills-heading" class="section-title">Skills</h2>
+        <ul class="skills-list">
+          <li class="skill-item">
+            <article class="skill-card">
+              <h3>HTML5</h3>
+              <p>시맨틱 마크업 및 웹 접근성 구조 설계</p>
+            </article>
+          </li>
+          <li class="skill-item">
+            <article class="skill-card">
+              <h3>CSS3</h3>
+              <p>모바일 퍼스트 반응형, Flexbox, Grid, 다크 모드 변수</p>
+            </article>
+          </li>
+          <li class="skill-item">
+            <article class="skill-card">
+              <h3>JavaScript (ES6+)</h3>
+              <p>DOM 조작, 이벤트 처리, 상태 기반 렌더링, 비동기 통신</p>
+            </article>
+          </li>
+          <li class="skill-item">
+            <article class="skill-card">
+              <h3>Git &amp; GitHub</h3>
+              <p>버전 관리 및 GitHub Pages 정적 사이트 배포</p>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. Projects (GitHub API 연동 영역) -->
+    <section id="projects" class="section projects reveal" aria-labelledby="projects-heading">
+      <div class="container">
+        <h2 id="projects-heading" class="section-title">Projects</h2>
+        <div id="projects-status" class="projects-status" aria-live="polite"></div>
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 5. Contact -->
+    <section id="contact" class="section contact reveal" aria-labelledby="contact-heading">
+      <div class="container">
+        <h2 id="contact-heading" class="section-title">Contact</h2>
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="contact-name">이름</label>
+            <input
+              type="text"
+              id="contact-name"
+              name="name"
+              autocomplete="name"
+              placeholder="이름을 입력하세요"
+            />
+            <p class="error-message" id="name-error" aria-live="polite"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-email">이메일</label>
+            <input
+              type="email"
+              id="contact-email"
+              name="email"
+              autocomplete="email"
+              placeholder="example@email.com"
+            />
+            <p class="error-message" id="email-error" aria-live="polite"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-message">메시지</label>
+            <textarea
+              id="contact-message"
+              name="message"
+              rows="5"
+              placeholder="전달할 내용을 입력하세요"
+            ></textarea>
+            <p class="error-message" id="message-error" aria-live="polite"></p>
+          </div>
+
+          <button type="submit" class="btn btn-primary">보내기</button>
+          <p class="success-message" id="form-success" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 누군가의 귀인. All rights reserved.</p>
+      <nav aria-label="소셜 링크">
+        <ul class="social-links">
+          <li>
+            <a href="https://github.com/본인아이디" target="_blank" rel="noopener noreferrer">
+              GitHub
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">
+              LinkedIn
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <button type="button" id="scroll-top-btn" class="scroll-top-btn" aria-label="맨 위로 이동">
+    ↑
+  </button>
+</body>
+</html>
