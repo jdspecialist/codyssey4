@@ -50,6 +50,13 @@
 - 섹션 등장 애니메이션(`IntersectionObserver`) 임계값: `threshold: 0.2`
 
 ## 스크린샷
+<<<<<<< HEAD
 - 데스크톱 화면: ![데스크톱 화면](./docs/desktop.png)
 - 모바일 화면: ![모바일 화면](./docs/mobile.png)
 - 다크 모드 화면: ![다크 모드 화면](./docs/dark.png)
+=======
+
+- 데스크톱 화면: ![데스크톱 화면](./docs/desktop.png)
+- 모바일 화면: ![모바일 화면](./docs/mobile.png)
+- 다크 모드 화면: ![다크 모드 화면](./docs/dark.png)
+>>>>>>> 75567674a1347474f4b178cd7e648b7160c0482f
